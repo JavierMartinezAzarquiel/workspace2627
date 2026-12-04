@@ -110,6 +110,19 @@ public class TresDimensiones {
 		 * Averiguar que curso tiene menos paridad
 		 * El grupo con menos parida es: Segundo de Informática
 		 */
+		int maximaDiferencia=0, grado=0, curso=0;  //valores iniciales
+		for (int i = 0; i < datos.length; i++) {
+			for (int j = 0; j < datos[i].length; j++) {
+				if(Math.abs(datos[i][j][0] - datos[i][j][1]) > maximaDiferencia) { 
+					maximaDiferencia = Math.abs(datos[i][j][0] - datos[i][j][1]);
+					grado = i;
+					curso = j;
+				}
+			}
+		}
+		System.out.println("El grupo con menos paridad es: " + cursos[curso] + " de " + grados[grado]);
+		
+		
 	}
 
 }
