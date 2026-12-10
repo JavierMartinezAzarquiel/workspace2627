@@ -1,7 +1,5 @@
 package hojaDeEjercicios;
 
-import java.util.Iterator;
-
 public class Ejercicio4 {
 
 	public static void main(String[] args) {
