@@ -47,7 +47,7 @@ public class PruebaArrayList {
 			System.out.println(lista.get(i));
 		}
 		
-		//bucle mas moderno
+		//bucle mas moderno foreach
 		for (String nombre : lista) {
 			System.out.println(nombre);
 		}
